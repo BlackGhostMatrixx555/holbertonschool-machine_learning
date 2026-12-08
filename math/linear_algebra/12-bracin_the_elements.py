@@ -1,10 +1,7 @@
 #!/usr/bin/env python3
-"""Perform element-wise arithmetic using NumPy."""
-import numpy as np
+"""Perform element-wise arithmetic on NumPy operands."""
 
 
 def np_elementwise(mat1, mat2):
     """Return the sum, difference, product and quotient in a tuple."""
-    a = np.asarray(mat1)
-    b = np.asarray(mat2)
-    return a + b, a - b, a * b, a / b
+    return mat1 + mat2, mat1 - mat2, mat1 * mat2, mat1 / mat2

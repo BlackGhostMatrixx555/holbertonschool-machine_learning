@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Transpose an array-like object using NumPy."""
-import numpy as np
+"""Transpose a NumPy array."""
 
 
 def np_transpose(matrix):
     """Return an independent transposed NumPy array."""
-    return np.transpose(matrix).copy()
+    return matrix.transpose().copy()
