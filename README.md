@@ -7,6 +7,7 @@ This repository contains my projects and exercises from the Machine Learning and
 | Project | Topics |
 | --- | --- |
 | [Linear Algebra](math/linear_algebra/) | Vectors, matrices, slicing, transposition, broadcasting, and matrix multiplication |
+| [Plotting](math/plotting/) | Line graphs, scatter plots, logarithmic scales, histograms, subplots, and stacked bars |
 
 ## Repository structure
 
@@ -14,7 +15,8 @@ This repository contains my projects and exercises from the Machine Learning and
 holbertonschool-machine_learning/
 ├── README.md
 └── math/
-    └── linear_algebra/
+    ├── linear_algebra/
+    └── plotting/
 ```
 
 ## Development environment
@@ -24,7 +26,7 @@ holbertonschool-machine_learning/
 - NumPy 1.25.2
 - pycodestyle 2.11.1
 
-These versions apply to the Linear Algebra project. Other projects may have different requirements.
+The Plotting project additionally requires Matplotlib 3.8.3 and Pillow 10.3.0. Other projects may have different requirements.
 
 ## Getting started
 
@@ -34,6 +36,7 @@ cd holbertonschool-machine_learning
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install numpy==1.25.2 pycodestyle==2.11.1
+python3 -m pip install matplotlib==3.8.3 Pillow==10.3.0
 ```
 
 Run the first exercise:
