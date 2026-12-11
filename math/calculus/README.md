@@ -19,7 +19,7 @@ Introduction to mathematical calculus for machine learning.
 | 4–8 | Derivatives and partial derivatives |
 | 9 | Sum of squares without loops |
 | 10 | Polynomial derivative |
-| 11–16 | Integral multiple-choice questions (pending source images) |
+| 11–16 | Integral multiple-choice questions |
 | 17 | Polynomial integral |
 
 Multiple-choice answer files contain only the answer number followed by a newline. Python scripts use documented functions and no external imports.
