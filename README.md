@@ -8,6 +8,7 @@ This repository contains my projects and exercises from the Machine Learning and
 | --- | --- |
 | [Linear Algebra](math/linear_algebra/) | Vectors, matrices, slicing, transposition, broadcasting, and matrix multiplication |
 | [Plotting](math/plotting/) | Line graphs, scatter plots, logarithmic scales, histograms, subplots, and stacked bars |
+| [Calculus](math/calculus/) | Summations, derivatives, partial derivatives, and polynomial integration |
 
 ## Repository structure
 
@@ -16,7 +17,8 @@ holbertonschool-machine_learning/
 ├── README.md
 └── math/
     ├── linear_algebra/
-    └── plotting/
+    ├── plotting/
+    └── calculus/
 ```
 
 ## Development environment
